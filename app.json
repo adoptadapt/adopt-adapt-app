@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "adopt-adapt-app",
-    "slug": "adopt-adapt-app",
+    "name": "Adopt & Adapt",
+    "slug": "adopt-and-adapt",
+    "scheme": "adoptandadapt",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -24,7 +25,9 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/logo.png"
     }
   }
 }
